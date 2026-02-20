@@ -1,0 +1,203 @@
+Simulação de Entrevista e Plano de Estudos – Cientista de Dados Júnior
+Entrevista Estruturada
+
+Entrevistador (IA):  
+Olá! Vou fazer perguntas sobre a vaga que você está estruturando. Para começar, qual o título da vaga e o propósito principal desse cargo?
+
+Usuário:  
+Cientista de dados junior
+
+Entrevistador:  
+Ótimo, entendido! Agora vamos para a próxima etapa: qual a senioridade esperada para essa vaga de Cientista de Dados Júnior e por que essa escolha?
+
+Usuário:  
+Junior
+
+Entrevistador:  
+Perfeito, então a vaga é para Cientista de Dados Júnior. Seguindo a sequência, quero entender melhor: quais tecnologias, frameworks e práticas você considera essenciais para esse cargo?
+
+Usuário:  
+Conhecimentos em lógica de programação, estatística, Power BI, e das linguagens python e SQL
+
+Entrevistador:  
+Excelente, ficou claro o stack técnico esperado. Agora vamos para o último ponto: quais comportamentos e atitudes você considera mais valorizados para essa vaga de Cientista de Dados Júnior?
+
+Usuário:  
+Comunicação, Ética e Trabalho em equipe
+
+Entrevistador:  
+Ótimo, temos todas as informações necessárias sobre a vaga. Antes de eu gerar o resumo analítico, você confirma que deseja que eu produza esse resumo agora?
+
+Usuário:  
+Sim
+📌 Resumo da Vaga: Cientista de Dados Júnior
+🎯 Título e Propósito
+
+    Cargo: Cientista de Dados Júnior
+
+    Objetivo: Apoiar na coleta, análise e interpretação de dados para gerar insights que auxiliem na tomada de decisão, utilizando ferramentas estatísticas e de programação.
+
+📈 Senioridade
+
+    Nível: Júnior
+
+    Justificativa: Profissional em início de carreira, com foco em desenvolvimento de habilidades técnicas e práticas sob supervisão de colegas mais experientes.
+
+🛠️ Stack Técnico
+
+    Conhecimentos essenciais:
+
+        Lógica de programação
+
+        Estatística aplicada
+
+        Power BI para visualização de dados
+
+        Linguagens: Python e SQL
+
+🤝 Soft Skills
+
+    Comportamentos valorizados:
+
+        Comunicação clara e eficaz
+
+        Ética profissional
+
+        Trabalho em equipe
+
+Simulação de Entrevista Técnica
+
+Usuário:  
+Quero que me entreviste para a vaga
+
+Entrevistador:  
+Perfeito, então vamos simular a entrevista para a vaga de Cientista de Dados Júnior. Eu vou conduzir como se fosse um processo seletivo real, fazendo uma pergunta por vez e avaliando suas respostas.
+
+👉 Você poderia me explicar, de forma simples, como utilizaria Python e SQL juntos em um projeto de análise de dados?
+
+Usuário:  
+Tanto Python como SQL podem ser utilizados para análises de bancos de dados, identificando tendências, oportunidades e gerando insights importantes para tomada de decisão na empresa.
+
+Entrevistador:  
+Boa resposta! Para aprofundar: imagine que você recebeu uma base de dados de vendas em SQL. Como você usaria Python para enriquecer essa análise além das consultas SQL básicas?
+
+Usuário:  
+Utilizando a estatística com Python, podemos verificar como estão as vendas ao longo do tempo, os produtos mais vendidos, como está a distribuição dessas vendas por região, por vendedor, por características do cliente (sexo, faixa etária, faixa de renda, etc). Assim podemos traçar planos para melhorar nossas vendas nos próximos períodos. Inclusive, podemos utilizar o próprio Python para gerar gráficos que nos permitam visualizar melhor essas informações.
+
+Entrevistador:  
+Excelente resposta! Agora: se você tivesse que explicar para alguém sem formação técnica o que significa a “distribuição normal” e por que ela é importante em ciência de dados, como faria?
+
+Usuário:  
+A distribuição normal é uma forma de mostrar como os valores se espalham em torno de uma média. Em resumo: é um modelo que mostra o que acontece “normalmente” e serve como base para muitas análises em ciência de dados.
+
+Entrevistador:  
+Boa explicação! Agora vamos explorar soft skills: imagine que você está em um projeto de análise de dados e precisa apresentar resultados para uma equipe que não tem conhecimento técnico. Como garantiria que sua comunicação fosse clara?
+
+Usuário:  
+Nesses casos, o melhor é utilizar gráficos ou tabelas que permitam visualizar as informações e compreender os insights obtidos. A apresentação deve ser feita utilizando linguagem e cores acessíveis, para que toda a equipe possa acompanhar sem dificuldades.
+
+Entrevistador:  
+Ótima resposta! Agora: imagine que, durante um projeto, você percebe que um colega cometeu um erro na análise de dados. Como abordaria essa situação?
+
+Usuário:  
+Creio que o melhor seria falar com o colega e explicar sobre o erro cometido, sempre com respeito e empatia.
+Feedback Analítico da Entrevista
+🌟 Pontos Fortes
+
+    Clareza técnica sobre Python e SQL.
+
+    Aplicação prática de estatística e visualização.
+
+    Comunicação acessível de conceitos complexos.
+
+    Soft skills sólidas: respeito, empatia e trabalho em equipe.
+
+🔍 Áreas de Desenvolvimento
+
+    Detalhamento técnico (ex.: citar bibliotecas como Pandas, Seaborn).
+
+    Profundidade estatística (aplicações práticas da distribuição normal).
+
+    Storytelling com dados (estruturar narrativa clara com problema, evidência e recomendação).
+
+📈 Avaliação Geral
+
+Perfil coerente com vaga de Cientista de Dados Júnior, com potencial de evolução rápida em projetos reais e aprofundamento em ferramentas estatísticas.
+Plano de Estudos – 1h/dia por 4 semanas
+Semana 1 – Fundamentos de Programação e SQL
+
+    Revisar Python básico.
+
+    Exercícios com Pandas.
+
+    SQL: SELECT, WHERE, JOIN, GROUP BY.
+
+    Mini-projeto: importar dados SQL para Python.
+
+    Vídeos:
+
+        Curso de Python para Iniciantes – Programação Dinâmica (https://www.youtube.com/watch?v=rfscVS0vtbw)
+
+        SQL Básico – Hashtag Programação (https://www.youtube.com/watch?v=HXV3zeQKqGY)
+
+Semana 2 – Estatística Aplicada
+
+    Média, mediana, variância, desvio padrão.
+
+    Distribuições (normal, binomial, uniforme).
+
+    Probabilidade e correlação.
+
+    Exercícios com NumPy e SciPy.
+
+    Mini-projeto: análise estatística de vendas.
+
+    Vídeos:
+
+        Estatística para Ciência de Dados – Curso em Vídeo (https://www.youtube.com/watch?v=xxpc-HPKN28)
+
+        Distribuição Normal Explicada – Khan Academy (https://www.youtube.com/watch?v=rzFX5NWojp4)
+
+Semana 3 – Visualização e Comunicação de Dados
+
+    Introdução ao Power BI.
+
+    Visualização com Matplotlib e Seaborn.
+
+    Storytelling com dados.
+
+    Mini-projeto: dashboard de vendas.
+
+    Vídeos:
+
+        Power BI do Zero – Hashtag Treinamentos (https://www.youtube.com/watch?v=AGrl-H87pRU)
+
+        Visualização de Dados com Seaborn – Data School (https://www.youtube.com/watch?v=GcXcSZ0gQps)
+
+Semana 4 – Integração e Projeto Final
+
+    Escolher base pública (ex.: Kaggle).
+
+    Consultas SQL iniciais.
+
+    Análise com Python.
+
+    Visualizações no Power BI ou Seaborn.
+
+    Apresentação final com insights.
+
+    Vídeos:
+
+        Projeto de Ciência de Dados do Zero – Programação Dinâmica (https://www.youtube.com/watch?v=ua-CiDNNj30)
+
+        Como Criar um Projeto de Data Science – Data Professor (https://www.youtube.com/watch?v=5rYj_0wNw6M)
+
+Dicas Extras
+
+    Usar Kaggle para bases reais.
+
+    Documentar estudos em Jupyter Notebook.
+
+    Publicar projetos no GitHub ou LinkedIn para portfólio.
+
+Esse README reúne toda a nossa conversa, incluindo a entrevista simulada, feedback e plano de estudos.
